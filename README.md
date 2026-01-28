@@ -1,4 +1,4 @@
-Create following endpoints:
+Created following endpoints:
 1. Get list of product order by title
 2. Get list of products categories
 3. Get top 10 products base on the price
@@ -6,7 +6,7 @@ Create following endpoints:
 5. Get the cheapest and expensive product 
 
 
-node RUNS at port http://localhost:8080
+node server RUNS at port http://localhost:8080
 
 REACT runs at port http://localhost:3000/
 
@@ -15,7 +15,7 @@ npm run base3
 
 
 RUN TEST
-npm 
+npm test
 
 
 
