@@ -1,0 +1,25 @@
+{
+  "name": "gapchallenge",
+  "version": "1.0.0",
+  "description": "This is a GAP challenge",
+  "repository": {
+    "type": "git",
+    "url": "test"
+  },
+  "license": "ISC",
+  "author": "Diego",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest",
+    "base3": "node app --base=3"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.2.2"
+  }
+}
